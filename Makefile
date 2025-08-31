@@ -1,4 +1,4 @@
-PREFIX ?= /usr/local
+PREFIX ?= /usr
 
 FILTER_PATH ?= $(DESTDIR)$(PREFIX)/lib/cups/filter
 PPD_PATH ?= $(DESTDIR)$(PREFIX)/share/ppd/okidata
